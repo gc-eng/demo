@@ -1,0 +1,9 @@
+{
+  "seed": 0,
+  "lr": 5e-05,
+  "beta": 0.1,
+  "batch": 32,
+  "temperature": 0.9,
+  "length_normalize": true,
+  "task": "add2"
+}

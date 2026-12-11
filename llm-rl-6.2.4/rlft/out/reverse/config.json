@@ -1,0 +1,10 @@
+{
+  "seed": 0,
+  "lr": 5e-05,
+  "batch": 32,
+  "n_group": 4,
+  "beta": 0.1,
+  "temperature": 0.8,
+  "direction": "reverse",
+  "task": "add2"
+}

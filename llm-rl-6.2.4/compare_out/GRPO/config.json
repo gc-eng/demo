@@ -1,0 +1,11 @@
+{
+  "seed": 0,
+  "lr": 5e-05,
+  "n_group": 8,
+  "batch": 32,
+  "clip": 0.2,
+  "kl_coef": 0.01,
+  "temperature": 0.7,
+  "std_normalize": true,
+  "task": "add2"
+}

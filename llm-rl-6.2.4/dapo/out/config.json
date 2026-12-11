@@ -1,0 +1,12 @@
+{
+  "seed": 0,
+  "lr": 5e-05,
+  "n_group": 8,
+  "batch": 32,
+  "eps_low": 0.2,
+  "eps_high": 0.28,
+  "kl_coef": 0.0,
+  "temperature": 0.7,
+  "dynamic_sampling": true,
+  "task": "add2"
+}

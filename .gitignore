@@ -1,0 +1,31 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---- 虚拟环境 ----
+.venv/
+venv/
+env/
+
+# ---- 训练产物：权重可重新训练，不入库 ----
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+**/common/_cache/
+
+# 说明：out/ 与 compare_out/ 下的 curve.png、metrics.json、config.json 保留入库，
+# 方便在 README 里展示结果、无需重跑；只有 .pt 权重被忽略。
+
+# ---- 教材 PDF：体积大且为版权材料，不入库 ----
+*.pdf
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*~
